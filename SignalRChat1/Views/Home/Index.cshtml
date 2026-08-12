@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    @*   <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p> *@
+   @*  <input id="userInput" placeholder="Name" />
+    <input id="messageInput" placeholder="Message" />
+    <button id="sendButton">Send</button>
+    <ul id="messagesList"></ul> *@
+
+
+    <div class="container">
+        <div class="row p-1">
+            <div class="col-1">User     </div>
+            <div class="col-5"><input type="text" id="userInput" placeholder="Name" /></div>
+        </div>
+        <div class="row p-1">
+            <div class="col-1">Message</div>
+            <div class="col-5"><input type="text" id="messageInput" placeholder="Message" /></div>
+        </div>
+        <div class="row p-1">
+            <div class="col-6 text-end">
+                <input type="button" id="sendButton" value="Send message" />
+            </div>
+
+        </div>
+
+        <div class="row p-1">
+            <div class="col-6">
+                <hr />
+            </div>
+
+        </div>
+        <div class="row p-1">
+            <div class="col-6">
+                <ul id="messagesList"></ul>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.js"></script>
+<script src="~/js/chat.js"></script>
